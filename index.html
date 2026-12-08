@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1931">
+  <meta name="description" content="Jea's personal portfolio.">
+  <title>Jea | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="portfolio" aria-label="Jea's portfolio">
+    <header class="topbar"><nav aria-label="Portfolio sections">
+      <button class="nav-link active" type="button" data-slide="0">Home</button>
+      <button class="nav-link" type="button" data-slide="1">Skills</button>
+      <button class="nav-link" type="button" data-slide="2">Projects</button>
+      <button class="nav-link" type="button" data-slide="3">Contact</button>
+    </nav></header>
+    <div class="slides" aria-live="polite">
+      <article class="slide active">
+        <div class="caption"><p class="eyebrow">COMPUTER SCIENCE STUDENT</p><h1>Hi, I’m Jea May E. Bonsobre.</h1><p>Interested in programming, softaware development, full stack developer, and computer science.</p></div>
+        <div class="home-orb" aria-label="Profile photo"></div>
+      </article>
+      <article class="slide skills-slide">
+        <div class="caption"><p class="eyebrow">MY TOOLKIT</p><h2>My Skills</h2>
+          <div class="skill-list" aria-label="Skills">
+            <div class="skill-item"><svg class="skill-logo" viewBox="0 0 64 64" role="img" aria-label="HTML logo"><path fill="#e44d26" d="M9 5h46l-4 47-19 7-19-7z"/><path fill="#f16529" d="M32 10h18l-3 38-15 5z"/><path fill="#fff" d="M19 16h27l-1 7H27l1 6h16l-2 17-10 4-10-4-1-8h7l1 4 3 1 4-1 1-6H20z"/></svg><span>HTML</span></div>
+            <div class="skill-item"><svg class="skill-logo" viewBox="0 0 64 64" role="img" aria-label="CSS logo"><path fill="#264de4" d="M9 5h46l-4 47-19 7-19-7z"/><path fill="#2965f1" d="M32 10h18l-3 38-15 5z"/><path fill="#fff" d="M19 16h27l-1 7H27l1 5h16l-2 18-10 4-10-4-1-8h7l1 4 3 1 4-1 1-6H20z"/></svg><span>CSS</span></div>
+            <div class="skill-item"><svg class="skill-logo" viewBox="0 0 64 64" role="img" aria-label="JavaScript logo"><rect x="5" y="5" width="54" height="54" rx="5" fill="#f7df1e"/><path fill="#171717" d="M29 43c1 4 3 6 7 6 3 0 4-1 4-3 0-2-1-3-5-5-6-2-9-5-9-10s4-8 10-8c6 0 9 3 11 8l-6 2c-1-2-2-4-5-4-2 0-3 1-3 3 0 2 1 3 5 4 6 2 9 5 9 10 0 6-4 9-11 9-7 0-11-3-12-9zM11 44l6-3c1 3 2 5 4 5s3-1 3-4V24h7v19c0 7-3 10-9 10-6 0-9-3-11-9z"/></svg><span>JavaScript</span></div>
+            <div class="skill-item"><svg class="skill-logo" viewBox="0 0 64 64" role="img" aria-label="Python logo"><path fill="#3776ab" d="M31 6c-13 0-13 6-13 13v7h15v3H12C5 29 4 35 4 42s4 13 11 13h7v-9c0-7 6-13 13-13h13c5 0 9-4 9-9V19C57 9 49 6 38 6zm-2 7a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/><path fill="#ffd343" d="M33 58c13 0 13-6 13-13v-7H31v-3h21c7 0 8-6 8-13s-4-13-11-13h-7v9c0 7-6 13-13 13H16c-5 0-9 4-9 9v5c0 10 8 13 19 13zm2-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg><span>Python</span></div>
+            <div class="skill-item"><svg class="skill-logo figma-logo" viewBox="0 0 48 64" role="img" aria-label="Figma logo"><path fill="#f24e1e" d="M0 8a8 8 0 0 1 8-8h16v16H8a8 8 0 0 1-8-8z"/><path fill="#ff7262" d="M24 0h16a8 8 0 0 1 0 16H24z"/><path fill="#a259ff" d="M0 24a8 8 0 0 1 8-8h16v16H8a8 8 0 0 1-8-8z"/><path fill="#1abcfe" d="M24 16h12a8 8 0 1 1 0 16H24z"/><path fill="#0acf83" d="M0 40a8 8 0 0 1 8-8h16v16H8a8 8 0 0 1-8-8z"/><path fill="#ff7262" d="M0 56a8 8 0 0 1 8-8h16v8a8 8 0 1 1-16 8H8a8 8 0 0 1-8-8z"/></svg><span>Figma</span></div>
+          </div>
+        </div>
+      </article>
+      <article class="slide projects-slide">
+        <div class="caption"><p class="eyebrow">PROJECT GALLERY</p><h2>My Projects</h2><p>My Works, XpenseLy is a full stack, Mi Tarea is also a full stack, and with the used of Figma for frontend, while Stlkr is a collaborative full stack work we made with my girlfriend.</p></div>
+        <section class="photo-carousel" aria-label="Projects photo carousel">
+          <div class="photo-frame"><img class="skill-photo" src="project-images/stlkr-login.jpg" alt="STLKR login screen"></div>
+          <div class="photo-controls"><button class="photo-arrow photo-previous" type="button" aria-label="Previous project image">&#10094;</button><span class="photo-count" aria-live="polite">1 / 3</span><button class="photo-arrow photo-next" type="button" aria-label="Next project image">&#10095;</button></div>
+          <div class="photo-dots" aria-label="Choose project image"><button class="photo-dot active" type="button" aria-label="Show STLKR login screen" aria-current="true"></button><button class="photo-dot" type="button" aria-label="Show Mi Tarea menu"></button><button class="photo-dot" type="button" aria-label="Show Xpensely login screen"></button></div>
+        </section>
+      </article>
+      <article class="slide"><div class="caption"><p class="eyebrow">LET’S CONNECT</p><h2>Get in touch.</h2><p>Have a project or opportunity in mind? I’d love to hear from you.</p><a class="contact-link" href="mailto:jea@example.com">entunabonsobrejeamay@gmail.com</a></div></article>
+    </div>
+    <button class="arrow previous" type="button" aria-label="Previous section">&#10094;</button>
+    <button class="arrow next" type="button" aria-label="Next section">&#10095;</button>
+    <div class="carousel-footer"><span class="counter" aria-live="polite">01 / 04</span><div class="dots" aria-label="Choose a section"><button class="dot active" type="button" aria-label="Show home" aria-current="true"></button><button class="dot" type="button" aria-label="Show skills"></button><button class="dot" type="button" aria-label="Show projects"></button><button class="dot" type="button" aria-label="Show contact"></button></div><span class="hint">Jea's Portfolio</span></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
