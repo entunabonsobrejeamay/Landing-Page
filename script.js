@@ -1,8 +1,4 @@
 const slides = [...document.querySelectorAll(".slide")];
-const profilePhoto = document.createElement("img");
-profilePhoto.src = "profile-photo.jpg";
-profilePhoto.alt = "Jea May E. Bonsobre profile photo";
-document.querySelector(".home-orb")?.append(profilePhoto);
 const counter = document.querySelector(".counter");
 const menu = [...document.querySelectorAll(".nav-link")];
 let current = 0;
