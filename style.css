@@ -10,7 +10,7 @@ body { overflow:hidden; background:var(--navy); color:var(--white); font:16px/1.
 .nav-link:hover,.nav-link.active { border-color:var(--light); color:var(--light); }
 .slide { display:none; animation:appear .45s ease; }
 .slide.active { display:block; }
-.home-background { position:absolute; z-index:0; inset:0; overflow:hidden; background:#071426; }
+.home-background { position:absolute; z-index:0; inset:0; overflow:hidden; background:#071426 url("project-images/home-background-1.jpg") center/cover no-repeat; }
 .home-background::after { position:absolute; inset:0; content:""; background:linear-gradient(90deg,#050914aa 0%,#07142666 48%,#07142622 100%),linear-gradient(0deg,#05091444,#05091411); }
 .home-background-image { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 42%; opacity:0; filter:saturate(.9); transform:scale(1.04); transition:opacity 1.2s ease; }
 .home-background-image.active { opacity:.88; }
@@ -22,8 +22,8 @@ h1,h2 { margin:0; font-size:clamp(42px,7vw,82px); line-height:1.03; letter-spaci
 .slide:first-child .caption { width:min(600px,48vw); }
 .slide:first-child .eyebrow { margin-bottom:18px; }
 .slide:first-child .caption>p:not(.eyebrow) { max-width:470px; margin-top:24px; line-height:1.75; }
-.home-orb { position:absolute; top:50%; right:14%; display:grid; width:clamp(190px,25vw,300px); aspect-ratio:1; place-items:center; transform:translateY(-50%); border:2px solid #72d7f7aa; border-radius:50%; background:radial-gradient(circle at 35% 30%,#163d5aaa,#0a193188 72%); box-shadow:0 0 0 9px #68d7ff12,0 0 45px #39bfff33,inset 0 0 30px #39bfff18; color:#e0f7ff; font-size:clamp(48px,8vw,90px); font-weight:800; letter-spacing:-.08em; }
-.home-orb img { width:100%; height:100%; border-radius:inherit; object-fit:cover; object-position:center 30%; }
+.home-orb { position:absolute; top:50%; right:12%; display:block; width:clamp(230px,28vw,340px); aspect-ratio:1; transform:translateY(-50%); overflow:hidden; border:3px solid #72d7f7cc; border-radius:50%; background:#0a1931; box-shadow:0 0 0 9px #68d7ff20,0 0 55px #39bfff55; }
+.home-orb img { position:absolute; inset:0; display:block; width:100%; height:100%; border-radius:50%; object-fit:cover; object-position:center 28%; }
 .skills-slide .caption { left:9%; width:min(510px,44vw); }
 .skill-list { display:grid; grid-template-columns:repeat(3,minmax(90px,1fr)); gap:16px; max-width:470px; margin-top:28px; }
 .skill-item { display:flex; min-height:104px; flex-direction:column; align-items:center; justify-content:center; gap:7px; border:1px solid #b3cfe533; border-radius:15px; background:#0a193180; color:#e0ebf4; font-size:13px; font-weight:650; }
@@ -48,7 +48,7 @@ h1,h2 { margin:0; font-size:clamp(42px,7vw,82px); line-height:1.03; letter-spaci
 @keyframes appear { from { opacity:.5; } to { opacity:1; } }
 @media (max-width:700px) {
   .topbar { justify-content:center; padding:14px 20px; }.topbar nav { width:100%; justify-content:space-between; gap:6px; }.nav-link { font-size:11px; }
-  .caption { top:37%; left:9%; width:82%; }.slide:first-child .caption { top:36%; left:9%; width:82%; }.slide:first-child .eyebrow { margin-bottom:13px; }.slide:first-child .caption>p:not(.eyebrow) { max-width:440px; margin-top:17px; line-height:1.6; }.home-orb { top:auto; right:50%; bottom:133px; width:90px; transform:translateX(50%); font-size:28px; }
+  .caption { top:37%; left:9%; width:82%; }.slide:first-child .caption { top:36%; left:9%; width:82%; }.slide:first-child .eyebrow { margin-bottom:13px; }.slide:first-child .caption>p:not(.eyebrow) { max-width:440px; margin-top:17px; line-height:1.6; }.home-orb { top:auto; right:50%; bottom:118px; width:clamp(150px,40vw,185px); transform:translateX(50%); }
   .skills-slide .caption { top:37%; left:9%; width:82%; }.skills-slide .caption h2 { font-size:clamp(34px,10vw,50px); }.skill-list { grid-template-columns:repeat(3,1fr); gap:8px; margin-top:15px; }.skill-item { min-height:72px; gap:3px; border-radius:11px; font-size:11px; }.skill-logo { width:30px; height:30px; }.figma-logo { width:23px; }
   .projects-slide .caption { top:22%; left:9%; width:82%; transform:translateY(0); }
   .projects-slide .caption h2 { font-size:clamp(34px,10vw,50px); }
