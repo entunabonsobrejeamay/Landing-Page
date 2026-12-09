@@ -54,9 +54,9 @@ window.addEventListener("scroll", () => {
 }, { passive: true });
 
 const projectPhotos = [
-  { src: "project-images/stlkr-login.jpg", alt: "STLKR login screen" },
-  { src: "project-images/mi-tarea-menu.jpg", alt: "Mi Tarea app menu" },
-  { src: "project-images/xpensely-login.jpg", alt: "Xpensely login screen" },
+  { src: "stlkr-login.jpg", alt: "STLKR login screen" },
+  { src: "mi-tarea-menu.jpg", alt: "Mi Tarea app menu" },
+  { src: "xpensely-login.jpg", alt: "Xpensely login screen" },
 ];
 let currentPhoto = 0;
 const photoImage = document.querySelector(".skill-photo");
